@@ -1,4 +1,4 @@
-# ComProg-1 Python Lab 6: NumPy & Pandas
+# ComProg-1 Python Lab 4.2: Algorithms and Big O
 
 **Student:** Jesier Cresencio 
 
